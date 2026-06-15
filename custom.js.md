@@ -1,19 +1,8 @@
 ```
-
-
-
-
 //alert("this is custom.js tt!");
-//console.log('this is custom.js !');
 
 var $editorBody = $('#gollum-editor-body-ace');
-var editDiv = $('#gollum-editor-body-ace.ace_text-input');
-var editor = ace.edit(editDiv[0], { rtlText: true });
-//window.ace_editor = editor;
-//console.log('window.ace_editor = => ' + window.ace_editor);
-
-//console.log('function $ ');
-if (editor) {
+if ($editorBody) {
 	document.addEventListener('paste', function(event) {
 		const items = (event.clipboardData || event.originalEvent.clipboardData).items;
 		for (let item of items) {
@@ -95,5 +84,6 @@ function now() {
 
 	return "" + y + "_" + m + d + "_" + h + min + "_" + s;
 }
+
 
 ```
